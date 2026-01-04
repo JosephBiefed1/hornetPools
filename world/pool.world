@@ -2,10 +2,235 @@
 <sdf version="1.5">
   <world name="default">
 
-   <include>
-      <uri>model://sun</uri>
-    </include>
-    
+   
+    <model name="pool_arena">
+      <static>true</static>
+      <pose>11.72 0 0 0 0 1.57</pose>
+      
+      <link name="bluepail">
+        <collision name="bluepail_collision">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/bluepail.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        
+        <visual name="bluepail_visual">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/bluepail.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+          
+        
+        </visual>
+      </link>
+
+      <link name="redpail">
+        <collision name="redpail_collision">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/redpail.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        
+        <visual name="redpail_visual">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/redpail.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+          
+        
+        </visual>
+      </link>
+      
+      <link name="redpail2">
+        <collision name="redpail2_collision">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/redpail2.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        
+        <visual name="redpail2_visual">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/redpail2.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+          
+        
+        </visual>
+      </link>
+
+      <link name="redpail3">
+        <collision name="redpail3_collision">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/redpail3.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        
+        <visual name="redpail3_visual">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/redpail3.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+          
+        
+        </visual>
+      </link>
+
+      
+      <link name="gate">
+        <collision name="gate_collision">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/GATE.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        
+        <visual name="gate_visual">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/GATE.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+          
+        
+        </visual>
+      </link>
+
+      <link name="orange_flare">
+        <collision name="orange_flare_collision">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/orangeflare.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        
+        <visual name="orange_flare_visual">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/orangeflare.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+          
+        
+        </visual>
+      </link>
+
+      <link name="red_flare">
+        <collision name="red_flare_collision">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/redflare.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        
+        <visual name="red_flare_visual">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/redflare.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+          
+        
+        </visual>
+      </link>
+
+      <link name="yellow_flare">
+        <collision name="yellow_flare_collision">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/yellowflare.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        
+        <visual name="yellow_flare_visual">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/yellowflare.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+          
+        
+        </visual>
+      </link>
+
+      <link name="blue_flare">
+        <collision name="blue_flare_collision">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/blueflare.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        
+        <visual name="blue_flare_visual">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/blueflare.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+          
+        
+        </visual>
+      </link>
+
+    <link name="start">
+        <collision name="start_collision">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/Start.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+        </collision>
+        
+        <visual name="start_visual">
+          <geometry>
+            <mesh>
+              <uri>model:///home/tanho/ros_ws/src/components/Start.obj</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+          
+        
+        </visual>
+      </link>
+
+      
+    </model>
+
     <model name="water">
       <static>true</static>
       <pose>0 0 1.02 3.1415 0 3.1415</pose>
@@ -18,14 +243,11 @@
               <size>26 51 2</size>
             </box>
           </geometry>
-          <material>
-            <ambient>0.2 0.2 0.9 1</ambient>
-            <diffuse>0.2 0.2 0.9 1</diffuse>
-            <specular>0.1 0.1 0.3 1</specular>
-            <emissive>0 0 0 1</emissive>
-          </material>
+          
         </visual>
       </link>
+      
+      
     </model>
 
     <model name="pool">
@@ -35,7 +257,7 @@
         <visual name="visual">
           <geometry>
             <mesh>
-              <uri>model://pool/pool.dae</uri>
+              <uri>model:///home/tanho/ros_ws/src/pool-simulator-uuv_sim/models/pool/pool.dae</uri>
               <scale>1 1 1</scale>
             </mesh>
           </geometry>
@@ -43,7 +265,7 @@
         <collision name="collision">
           <geometry>
               <mesh>
-                <uri>model://pool/pool.dae</uri>
+                <uri>model:///home/tanho/ros_ws/src/pool-simulator-uuv_sim/models/pool/pool.dae</uri>
                 <scale>1 1 1</scale>
               </mesh>
           </geometry>
